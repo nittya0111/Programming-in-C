@@ -1,0 +1,39 @@
+#include<stdio.h>
+int main(){
+	int i, j, n, c, flag = 0;
+int a[5][5];
+	printf("Enter no of rows, columns: ");
+	scanf("%d%d", &n, &c);
+	printf("Enter elements of matrix:\n");
+	for(i=0; i<n; i++){
+	for(j=0; j<n; j++)
+		{
+		scanf("%d",&a[i][j]);
+		}
+	}
+	if(n!=c)
+	{
+		printf("Matrix must be square matrix\n");
+}
+	else
+{
+	for(i=0;i<n;i++){
+		for(j=i+1;j<c; j++)
+		{
+			if(a[i][j]!=0)
+			{
+				flag = 1;
+				break;
+			}
+		}
+	}
+	if(flag == 1)
+	{
+		printf("Not a lower triangular matrix\n");
+	}
+	else{
+		printf("Lower triangular matrix\n");
+		}
+	}
+		return 0;
+}
