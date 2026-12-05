@@ -1,0 +1,23 @@
+#include <stdio.h>
+#include<math.h>
+int main(){
+	int a,b;
+	float arr[100];
+	float sum, Mean, Variance=0, Deviation;
+	printf("Enter the number of values: ");
+	scanf("%d", &a);
+	printf("Enter values : ");
+	for(b=0 ;b < a; b++){
+		scanf("%f", &arr[b]);
+		sum+= arr[b];
+	} Mean = sum/a;
+	for (b=0;b<a;b++){
+		Variance += ((arr[b] - Mean) * (arr[b]- Mean))/a;
+	}
+
+	Deviation = sqrt(Variance);
+	printf("Mean = %.2f\n", Mean);
+	printf("Variance = %.2f\n", Variance);
+	printf("Deviation = %.2f\n", Deviation);
+	return 0;
+}
